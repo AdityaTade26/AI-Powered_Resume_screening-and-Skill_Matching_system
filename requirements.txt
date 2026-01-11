@@ -1,0 +1,6 @@
+
+faiss-cpu
+pdfplumber
+numpy
+python-dotenv
+
